@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finder — Real Black Friday Deals, Checked 29 Nov 2026</title>
+<meta name="description" content="41 real Black Friday and Cyber Monday deals, each with its store link, sale price, usual price, check time and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<div class="topbar"><span>Black Friday <b>27 Nov</b> &middot; Cyber Monday <b>30 Nov 2026</b></span><span id="top-count"></span></div>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Friday Finder<em>.</em></h1>
+    <p>Real Black Friday deals, checked one by one — sale price, usual price, store link, and an honest call on whether the discount is actually worth it.</p>
+    <p class="checked-note">Every price on this page was checked on 29 Nov 2026, 05:50 WIB. Prices move fast — the store link is the final word.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<div class="controls">
+  <div class="search-row">
+    <input type="search" id="q" placeholder="Search deals — try &ldquo;AirPods&rdquo;, &ldquo;TV&rdquo; or &ldquo;Dyson&rdquo;&hellip;" aria-label="Search deals">
+    <select id="store" aria-label="Filter by store"></select>
+    <select id="min-discount" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="discount">Best discount first</option>
+      <option value="savings">Biggest saving first</option>
+      <option value="price-low">Lowest price first</option>
+      <option value="price-high">Highest price first</option>
+    </select>
+  </div>
+  <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+</div>
+<p class="result-line" id="result-line"></p>
+<main class="board" id="board"></main>
+<div class="empty" id="empty" hidden>
+  <p>No deals match that search. Try a different word or clear the filters.</p>
+  <button id="clear-filters" type="button">Clear all filters</button>
+</div>
+<section class="howto">
+  <h2>How to read this board</h2>
+  <ol>
+    <li><strong>Genuine steal</strong> — 50% or more off, at or near the lowest price reported this year.</li>
+    <li><strong>Strong price</strong> — a big cut on a current model, or a rare discount on a brand that hardly ever cuts prices.</li>
+    <li><strong>Solid deal</strong> — a real saving, but the item has sold near this price before.</li>
+    <li><strong>Routine sale</strong> — a small cut. Only worth it if you were buying it anyway.</li>
+  </ol>
+  <p class="fine">Usual prices are the stores&rsquo; own list prices as reported by the deals sources named on each card. &ldquo;Save&rdquo; is usual price minus sale price, and the discount % is computed from those two numbers — never typed in by hand. Links go to the store&rsquo;s own search page for the product, so you land on the live listing.</p>
+</section>
+<footer>
+  Friday Finder &middot; Black Friday 2026 &middot; Prices checked 29 Nov 2026, 05:50 WIB &middot; Always confirm the price at the store before buying.
+</footer>
+</body>
+</html>
